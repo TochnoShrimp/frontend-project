@@ -1,0 +1,157 @@
+.home-page {
+  width: 100%;
+  font-family: system-ui;
+}
+
+/* контейнер */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HERO */
+.hero {
+  background: #659dc2;
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  color: #e0f2fe;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* stats */
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: #dbeafe;
+  padding: 16px 20px;
+  border-radius: 10px;
+  min-width: 140px;
+  border: 1px solid #bfdbfe;
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #1e40af;
+}
+
+/* MAP */
+.map-section {
+  padding: 50px 0;
+  background: #e0f2fe;
+}
+
+.map-section h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #1e3a8a;
+}
+
+.map-loading {
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 10px;
+}
+
+/* HOW */
+.how-it-works {
+  padding: 50px 0;
+}
+
+.how-it-works h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.steps {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.step {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 260px;
+  border: 1px solid #e5e7eb;
+}
+
+.step-icon {
+  width: 40px;
+  height: 40px;
+  background: #2563eb;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.step h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.step p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* CTA */
+.cta {
+  background: #5c8baa;
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.cta h2 {
+  margin-bottom: 20px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+}

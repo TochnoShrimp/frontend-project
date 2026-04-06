@@ -1,0 +1,27 @@
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.badge-active {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-progress {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.badge-resolved {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.badge-rejected {
+  background: #e5e7eb;
+  color: #4b5563;
+}

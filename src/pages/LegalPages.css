@@ -1,0 +1,116 @@
+/* src/pages/LegalPages.css */
+
+.legal-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 40px 20px;
+}
+
+.legal-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.back-link:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+.legal-page h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #007bff;
+}
+
+.last-updated {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.legal-page section {
+  margin-bottom: 30px;
+}
+
+.legal-page h2 {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 15px;
+  padding-left: 10px;
+  border-left: 3px solid #007bff;
+}
+
+.legal-page p {
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.legal-page ul {
+  margin: 15px 0;
+  padding-left: 30px;
+}
+
+.legal-page li {
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.legal-page .contact-info {
+  margin-top: 40px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #007bff;
+}
+
+.legal-page .contact-info h3 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.legal-page .contact-info p {
+  margin-bottom: 8px;
+}
+
+/* Адаптация для мобильных устройств */
+@media (max-width: 768px) {
+  .legal-page {
+    padding: 20px 15px;
+  }
+  
+  .legal-container {
+    padding: 20px;
+  }
+  
+  .legal-page h1 {
+    font-size: 24px;
+  }
+  
+  .legal-page h2 {
+    font-size: 18px;
+  }
+  
+  .legal-page p,
+  .legal-page li {
+    font-size: 14px;
+  }
+}
